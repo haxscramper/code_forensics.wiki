@@ -4,7 +4,7 @@ Generate a burndown plot of the code in the repository - at each sample point, w
 :-------------------------:|:-------------------------:
 ![image](https://user-images.githubusercontent.com/20562256/185210410-74d316ae-9167-4118-b995-24e1a0fae463.png)  |  ![image](https://user-images.githubusercontent.com/20562256/185210431-0c0c2930-5a46-4c87-91a8-73f4fa2ca031.png)
 
-Each bar in the plot shows the distribution of the code's origin. At first, the project starts completely in the magenta area, but as new code is added and old is removed or gets rewritten, the original part shrinks down in relation to others. Concrete numbers are presented in the tables below each plot, highlighted using gradient for convenience. 
+Each bar in the plot shows the distribution of the code's origin. At first, the project starts completely in the magenta area, but as new code is added and old is removed or gets rewritten, the original part shrinks down in relation to others. Concrete numbers are presented in the tables below each plot, highlighted using gradient for convenience. This kind of plot allows to clearly see the current development velocity of the project. 
 
 
 
